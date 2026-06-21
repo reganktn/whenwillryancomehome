@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WhenWillRyanComeHome?</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="aurora"></div>
+
+<header>
+
+<h1>WhenWillRyanComeHome?</h1>
+
+<p class="subtitle">
+The investigation continues...
+</p>
+
+<div id="clock"></div>
+
+</header>
+
+<main>
+
+<div class="stats-grid">
+
+<div class="stat-card">
+
+<h2>Days He Hasn't Been Home</h2>
+
+<div class="number" id="awayDays">0</div>
+
+</div>
+
+<div class="stat-card">
+
+<h2>Days He Has Been Home</h2>
+
+<div class="number" id="homeDays">0</div>
+
+<div class="controls">
+<button id="homeDown">▼</button>
+<button id="homeUp">▲</button>
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<h2>Days He Stayed Home</h2>
+
+<div class="number" id="stayDays">0</div>
+
+<div class="controls">
+<button id="stayDown">▼</button>
+<button id="stayUp">▲</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="status-box">
+
+<h2>Current Status</h2>
+
+<div id="statusText">
+Searching...
+</div>
+
+</div>
+
+</main>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

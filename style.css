@@ -1,0 +1,154 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Space Grotesk',sans-serif;
+background:#050505;
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+.aurora{
+position:fixed;
+inset:0;
+z-index:-1;
+pointer-events:none;
+
+background:
+radial-gradient(circle at 20% 20%,
+rgba(147,51,234,.25),
+transparent 35%),
+
+radial-gradient(circle at 80% 30%,
+rgba(0,255,255,.15),
+transparent 35%),
+
+radial-gradient(circle at 50% 80%,
+rgba(255,0,128,.15),
+transparent 40%);
+
+filter:blur(120px);
+
+animation:auroraMove 20s infinite ease-in-out;
+}
+
+@keyframes auroraMove{
+0%{transform:translate(0,0);}
+50%{transform:translate(50px,-40px);}
+100%{transform:translate(0,0);}
+}
+
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+h1{
+font-size:4rem;
+}
+
+.subtitle{
+margin-top:10px;
+opacity:.7;
+}
+
+#clock{
+margin-top:15px;
+opacity:.8;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+padding:40px;
+max-width:1400px;
+margin:auto;
+}
+
+.stat-card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+border-radius:24px;
+backdrop-filter:blur(20px);
+padding:30px;
+text-align:center;
+transition:.4s;
+}
+
+.stat-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px rgba(138,43,226,.3);
+}
+
+.number{
+font-size:5rem;
+font-weight:700;
+
+background:
+linear-gradient(
+90deg,
+#8b5cf6,
+#00ffff
+);
+
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.controls{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-top:20px;
+}
+
+.controls button{
+width:60px;
+height:60px;
+border:none;
+border-radius:16px;
+cursor:pointer;
+font-size:1.3rem;
+color:white;
+
+background:
+linear-gradient(
+135deg,
+#7c3aed,
+#06b6d4
+);
+
+transition:.3s;
+}
+
+.controls button:hover{
+transform:scale(1.1);
+}
+
+.status-box{
+max-width:900px;
+margin:40px auto;
+padding:30px;
+
+background:
+rgba(255,255,255,.03);
+
+border-radius:24px;
+
+border:
+1px solid rgba(255,255,255,.08);
+
+text-align:center;
+}
+
+#statusText{
+margin-top:15px;
+font-size:1.5rem;
+color:#00ffff;
+font-weight:700;
+}
